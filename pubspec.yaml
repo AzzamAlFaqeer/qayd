@@ -1,0 +1,42 @@
+name: qayd
+description: "Qayd: offline-first Arabic accounting and POS app (Flutter)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.3.2
+  intl: any
+  pdf: ^3.13.1
+  printing: ^5.15.1
+  mobile_scanner: ^7.5.0
+  google_sign_in: ^7.2.0
+  googleapis: ^19.0.0
+  http: ^1.6.0
+  local_auth: ^3.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Tajawal
+      fonts:
+        - asset: assets/fonts/Tajawal-Light.ttf
+        - asset: assets/fonts/Tajawal-Regular.ttf
+          weight: 500
+        - asset: assets/fonts/Tajawal-Medium.ttf
+          weight: 600
+        - asset: assets/fonts/Tajawal-Bold.ttf
+          weight: 700
