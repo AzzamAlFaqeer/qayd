@@ -251,14 +251,32 @@
   "wait": 2.5
  },
  {
-  "tap": "اللغة والمظهر|Language and look",
-  "scroll": true,
-  "settle": 1.5
+  "swipe": "down"
+ },
+ {
+  "swipe": "down"
+ },
+ {
+  "swipe": "down"
+ },
+ {
+  "swipe": "down"
+ },
+ {
+  "swipe": "down"
+ },
+ {
+  "swipe": "down"
+ },
+ {
+  "swipe": "down"
+ },
+ {
+  "wait": 1.5
  },
  {
   "tap": "English",
   "exact": true,
-  "scroll": true,
   "settle": 3
  },
  {
