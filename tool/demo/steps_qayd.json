@@ -1,0 +1,295 @@
+[
+ {
+  "wait": 4
+ },
+ {
+  "mark": "home"
+ },
+ {
+  "wait": 2
+ },
+ {
+  "swipe": "up"
+ },
+ {
+  "wait": 1.5
+ },
+ {
+  "swipe": "up"
+ },
+ {
+  "wait": 1.5
+ },
+ {
+  "swipe": "down"
+ },
+ {
+  "swipe": "down"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "tap": "الكاشير|Cashier",
+  "bottom": true,
+  "settle": 2.5
+ },
+ {
+  "mark": "cashier"
+ },
+ {
+  "wait": 1.5
+ },
+ {
+  "tap": "ماء معدني",
+  "settle": 1.2
+ },
+ {
+  "tap": "عصير برتقال",
+  "settle": 1.2
+ },
+ {
+  "tap": "قهوة عربية",
+  "settle": 1.2
+ },
+ {
+  "mark": "cart-filled"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "tap": "السلة|Cart",
+  "settle": 2.5
+ },
+ {
+  "mark": "cart-sheet"
+ },
+ {
+  "wait": 2
+ },
+ {
+  "tap": "إتمام البيع|Complete sale",
+  "scroll": true,
+  "settle": 3
+ },
+ {
+  "mark": "sale-done"
+ },
+ {
+  "wait": 2.5
+ },
+ {
+  "tap": "عملية جديدة|New sale",
+  "settle": 2
+ },
+ {
+  "tap": "المخزون|Inventory",
+  "bottom": true,
+  "settle": 2.5
+ },
+ {
+  "mark": "inventory"
+ },
+ {
+  "wait": 1.5
+ },
+ {
+  "swipe": "up"
+ },
+ {
+  "wait": 1.5
+ },
+ {
+  "swipe": "up"
+ },
+ {
+  "wait": 1.5
+ },
+ {
+  "swipe": "down"
+ },
+ {
+  "swipe": "down"
+ },
+ {
+  "tap": "المزيد|More",
+  "bottom": true,
+  "settle": 2
+ },
+ {
+  "mark": "more"
+ },
+ {
+  "tap": "التقارير|Reports",
+  "settle": 3
+ },
+ {
+  "mark": "reports"
+ },
+ {
+  "wait": 1.5
+ },
+ {
+  "swipe": "up"
+ },
+ {
+  "wait": 2
+ },
+ {
+  "swipe": "up"
+ },
+ {
+  "wait": 2
+ },
+ {
+  "swipe": "down"
+ },
+ {
+  "swipe": "down"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "tap": "المنتجات|Products",
+  "settle": 2.5
+ },
+ {
+  "mark": "reports-products"
+ },
+ {
+  "wait": 2
+ },
+ {
+  "back": true
+ },
+ {
+  "wait": 1.5
+ },
+ {
+  "tap": "رؤى الأعمال|Insights",
+  "settle": 3
+ },
+ {
+  "mark": "insights"
+ },
+ {
+  "wait": 2
+ },
+ {
+  "swipe": "up"
+ },
+ {
+  "wait": 2
+ },
+ {
+  "swipe": "up"
+ },
+ {
+  "wait": 2
+ },
+ {
+  "back": true
+ },
+ {
+  "wait": 1.5
+ },
+ {
+  "tap": "الإعدادات|Settings",
+  "settle": 2.5
+ },
+ {
+  "mark": "settings"
+ },
+ {
+  "wait": 1.5
+ },
+ {
+  "tap": "فتح الاستيراد الذكي|Open smart import",
+  "scroll": true,
+  "settle": 2.5
+ },
+ {
+  "mark": "import-empty"
+ },
+ {
+  "wait": 1.5
+ },
+ {
+  "tap": "تجربة بمثال|Try a sample",
+  "scroll": true,
+  "settle": 3
+ },
+ {
+  "mark": "import-read"
+ },
+ {
+  "wait": 2
+ },
+ {
+  "swipe": "up"
+ },
+ {
+  "wait": 2
+ },
+ {
+  "swipe": "up"
+ },
+ {
+  "wait": 1.5
+ },
+ {
+  "tap": "إنشاء فاتورة الشراء|Create purchase invoice",
+  "scroll": true,
+  "settle": 3
+ },
+ {
+  "mark": "import-created"
+ },
+ {
+  "wait": 2.5
+ },
+ {
+  "tap": "اللغة والمظهر|Language and look",
+  "scroll": true,
+  "settle": 1.5
+ },
+ {
+  "tap": "English",
+  "exact": true,
+  "scroll": true,
+  "settle": 3
+ },
+ {
+  "mark": "english"
+ },
+ {
+  "wait": 2
+ },
+ {
+  "tap": "ليلي|Dark",
+  "settle": 3
+ },
+ {
+  "mark": "dark"
+ },
+ {
+  "wait": 2.5
+ },
+ {
+  "tap": "فاتح|Light",
+  "settle": 2.5
+ },
+ {
+  "tap": "العربية",
+  "exact": true,
+  "settle": 3
+ },
+ {
+  "mark": "arabic-again"
+ },
+ {
+  "wait": 2
+ }
+]
