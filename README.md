@@ -28,4 +28,15 @@ flutter run -d chrome
 Ledger tests check that the trial balance sums to zero, the accounting equation holds, stock matches stock moves, and backups round trip.
 
 ## License
-MIT. Font: IBM Plex Sans Arabic (SIL OFL 1.1).
+MIT. Font: Tajawal (SIL OFL 1.1).
+
+## Screenshots
+<p><img src="docs/screens/home_ar.png" width="240"> <img src="docs/screens/cashier_ar.png" width="240"> <img src="docs/screens/insights_ar.png" width="240"></p>
+<p><img src="docs/screens/accounting_ar.png" width="240"> <img src="docs/screens/reports_ar.png" width="240"> <img src="docs/screens/home_en.png" width="240"></p>
+
+## Google Drive backup (optional, free)
+1. console.cloud.google.com: create a project, enable "Google Drive API".
+2. OAuth consent screen: External, add your Google account as a test user, add scope `drive.appdata`.
+3. Create OAuth client IDs: Android (package `dev.azzam.qayd`, SHA-1 of your signing key), iOS (bundle id), and a Web client (used as server client ID).
+4. Build with `--dart-define=GOOGLE_CLIENT_ID=<ios client id> --dart-define=GOOGLE_SERVER_CLIENT_ID=<web client id>`.
+Backups go to the app's hidden Drive folder only. Without these IDs the app hides the buttons and shows a note.
