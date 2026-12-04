@@ -1,6 +1,6 @@
 import 'dart:io';
 import 'package:flutter/services.dart';
-import 'package:flutter_localizations/flutter_localizations.dart' show GlobalWidgetsLocalizations, GlobalCupertinoLocalizations;
+import 'package:flutter_localizations/flutter_localizations.dart' show GlobalWidgetsLocalizations;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:qayd/core/format.dart';
@@ -59,7 +59,7 @@ Future<void> pumpScreen(WidgetTester tester, Store store, Widget screen, {Size s
       themeMode: store.settings.theme == 'dark' ? ThemeMode.dark : ThemeMode.light,
       locale: Locale(store.settings.lang),
       supportedLocales: const [Locale('ar'), Locale('en')],
-      localizationsDelegates: const [GlobalMaterialLocalizations.delegate, GlobalWidgetsLocalizations.delegate, GlobalCupertinoLocalizations.delegate],
+      localizationsDelegates: const [GlobalMaterialLocalizations.delegate, GlobalWidgetsLocalizations.delegate],
       home: screen,
     ),
   ));
