@@ -4,6 +4,8 @@ Offline-first accounting and point-of-sale app for small shops. Arabic-first (RT
 
 > All data in the demo is synthetic. No real businesses, people or invoices.
 
+**Live demo:** https://azzamalfaqeer.github.io/qayd/
+
 ## Features
 - Cashier (POS), sales invoices, returns
 - Inventory, units, low-stock alerts, stocktake
@@ -40,3 +42,9 @@ MIT. Font: Tajawal (SIL OFL 1.1).
 3. Create OAuth client IDs: Android (package `dev.azzam.qayd`, SHA-1 of your signing key), iOS (bundle id), and a Web client (used as server client ID).
 4. Build with `--dart-define=GOOGLE_CLIENT_ID=<ios client id> --dart-define=GOOGLE_SERVER_CLIENT_ID=<web client id>`.
 Backups go to the app's hidden Drive folder only. Without these IDs the app hides the buttons and shows a note.
+
+## Notes and limits
+- Invoice import reads pasted text or a PDF text layer. On-device ML Kit OCR has no Arabic model, so Arabic photo OCR is not included; paste text from any OCR tool or use the sample button.
+- The iOS CI build is unsigned (no Apple developer account needed). Installing on a device needs your own signing.
+- Data is stored on-device (local JSON). Use backup to Google Drive or CSV/PDF export.
+- The web demo cannot sign in to Google Drive; use the Android or iOS app for that.
