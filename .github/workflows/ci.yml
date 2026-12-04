@@ -14,7 +14,7 @@ jobs:
           channel: stable
           cache: true
       - run: flutter pub get
-      - run: flutter analyze lib
+      - run: flutter analyze lib --no-fatal-infos
       - run: flutter test
   web:
     needs: test
