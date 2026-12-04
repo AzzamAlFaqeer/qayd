@@ -214,7 +214,7 @@ class _CashierScreenState extends State<CashierScreen> {
                 Row(children: [
                   Text(money(p.price), style: TextStyle(fontWeight: FontWeight.w800, color: Theme.of(context).colorScheme.primary)),
                   const Spacer(),
-                  Text(out ? t('نفد', 'Out') : '${qty(p.stock - inCart)}',
+                  Text(out ? t('نفد', 'Out') : qty(p.stock - inCart),
                       style: TextStyle(fontSize: 12, color: out ? Palette.bad : mutedOf(context))),
                 ]),
               ]),
@@ -390,7 +390,7 @@ class _CartPanelState extends State<_CartPanel> {
                                 for (var k = 0; k < l.product.extraUnits.length; k++)
                                   PopupMenuItem(value: k + 1, child: Text('${l.product.extraUnits[k].name}  ·  ${money(l.product.extraUnits[k].price)}')),
                               ],
-                              child: Pill('${l.unitName}', color: Theme.of(context).colorScheme.primary),
+                              child: Pill(l.unitName, color: Theme.of(context).colorScheme.primary),
                             )
                           else
                             Text(l.unitName, style: TextStyle(color: mutedOf(context))),
