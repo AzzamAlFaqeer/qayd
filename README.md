@@ -32,6 +32,12 @@ Ledger tests check that the trial balance sums to zero, the accounting equation 
 ## License
 MIT. Font: Tajawal (SIL OFL 1.1).
 
+## Demo
+
+[Silent demo video (mp4)](docs/qayd-demo.mp4), 4.0 MB. Screen recording of the app with synthetic demo data, not recorded on a physical phone.
+
+Not covered by the video: Google Drive backup (the web demo cannot sign in), Arabic photo OCR (not included), and iOS or Android on a device.
+
 ## Screenshots
 <p><img src="docs/screens/home_ar.png" width="240"> <img src="docs/screens/cashier_ar.png" width="240"> <img src="docs/screens/insights_ar.png" width="240"></p>
 <p><img src="docs/screens/accounting_ar.png" width="240"> <img src="docs/screens/reports_ar.png" width="240"> <img src="docs/screens/home_en.png" width="240"></p>
